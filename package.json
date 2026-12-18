@@ -61,5 +61,8 @@
     "markdown",
     "static-site",
     "docs"
-  ]
+  ],
+  "overrides": {
+    "vite": "7.3.8"
+  }
 }
